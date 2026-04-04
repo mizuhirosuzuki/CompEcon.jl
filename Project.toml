@@ -1,0 +1,21 @@
+name = "CompEcon"
+uuid = "1375f997-1772-542d-b6fa-a8ee39124556"
+authors = ["Spencer Lyon <spencer.lyon@stern.nyu.edu>"]
+version = "0.4.0"
+
+[deps]
+BasisMatrices = "08854c51-b66b-5062-a90d-8e7ae4547a49"
+QuantEcon = "fcd29c91-0bd7-5a09-975d-7ac3f643a60c"
+Reexport = "189a3867-3050-52da-a836-e630ba90ab69"
+
+[compat]
+BasisMatrices = "0.3 - 0.7"
+QuantEcon = "0.16"
+Reexport = "0.2, 1"
+julia = "1.6"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
